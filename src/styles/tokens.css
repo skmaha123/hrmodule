@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+:root {
+  --navy-dark: #0c1f33;
+  --navy: #143a5c;
+  --navy-mid: #1d4e78;
+  --teal: #14b8a6;
+  --teal-light: #5eead4;
+  --white: #ffffff;
+  --offwhite: #f7f9fa;
+  --card-bg: #eef3f6;
+  --card-border: #dbe4ea;
+  --text-dark: #1c2b36;
+  --text-muted: #5c6b78;
+  --text-onnavy: #d6e4ee;
+  --text-onnavy-muted: #9fb7c8;
+  --success: #16a34a;
+  --warning: #d97706;
+  --danger: #dc2626;
+  --font-head: 'Space Grotesk', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  --radius: 14px;
+  --shadow-card: 0 1px 2px rgba(12,31,51,0.06), 0 4px 16px rgba(12,31,51,0.06);
+}
+
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; margin: 0; }
+
+body {
+  background: var(--offwhite);
+  color: var(--text-dark);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4 { font-family: var(--font-head); margin: 0; color: var(--text-dark); }
+p { margin: 0; }
+button { font-family: var(--font-body); cursor: pointer; }
+a { color: inherit; }
+::selection { background: var(--teal-light); color: var(--navy-dark); }
+:focus-visible { outline: 2px solid var(--teal); outline-offset: 2px; }
+.mono { font-family: var(--font-mono); }
+
+input[type="range"] {
+  -webkit-appearance: none;
+  width: 100%;
+  height: 6px;
+  border-radius: 999px;
+  background: #dbe4ea;
+  outline: none;
+}
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 18px; height: 18px; border-radius: 50%;
+  background: var(--teal);
+  border: 3px solid var(--white);
+  box-shadow: 0 1px 4px rgba(0,0,0,0.25);
+  cursor: pointer;
+}
+input[type="range"]::-moz-range-thumb {
+  width: 18px; height: 18px; border-radius: 50%;
+  background: var(--teal);
+  border: 3px solid var(--white);
+  cursor: pointer;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
